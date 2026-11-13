@@ -1,6 +1,6 @@
 # Codex Instructions - Full Dark Premium Edition
 
-Use this folder as the controlling source for the Full Dark Premium conversion of `Mave9055/from-the-storm-to-the-fire`.
+Use this folder as the controlling source for the Full Dark Premium conversion of `daniel-lingar/from-the-storm-to-the-fire`.
 
 ## Source-of-truth rule
 

@@ -23,7 +23,7 @@ The memoir contains direct discussion of childhood violence, addiction, grief, s
 
 ## Related projects
 
-- [WRH Master Curriculum](https://github.com/Mave9055/wrh-master-curriculum)
-- [WRH Pilot Deployment Package](https://github.com/Mave9055/WRH-Pilot-Deployment-Package)
-- [The Rescue Boat & Other Counter-Narratives](https://github.com/Mave9055/ebook-manuscript)
-- [Book Production Workflow](https://github.com/Mave9055/from-storm-to-fire-book-production)
+- [WRH Master Curriculum](https://github.com/daniel-lingar/wrh-master-curriculum)
+- [WRH Pilot Deployment Package](https://github.com/daniel-lingar/WRH-Pilot-Deployment-Package) (private)
+- [The Rescue Boat & Other Counter-Narratives](https://github.com/daniel-lingar/rescue-boat)
+- [Book Production Workflow](https://github.com/daniel-lingar/from-storm-to-fire-book-production)
