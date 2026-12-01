@@ -1,6 +1,6 @@
 # MASTER INDEX — Daniel Lingar's Complete Project Ecosystem
 
-**Last Updated:** July 18, 2026  
+**Last Updated:** December 1, 2026  
 **Purpose:** Single source of truth for trauma-informed projects, curriculum, and business infrastructure  
 **For:** Quick reference when memory/focus is difficult (CPTSD support)
 
@@ -25,7 +25,8 @@ You have **18 core repositories** across five focused clusters:
 - **Description:** The current public memoir is the Complete 25-Chapter Master, five parts
 - **Status:** ✅ CURRENT PUBLIC READER — Complete 25-Chapter Master
 - **Key Files:**
-  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — current source manuscript
+  - `downloads/From-the-Storm-to-the-Fire-Master-2026-11-30-draft.txt` — current source manuscript (Nov 30, 2026 draft, 36-name loss list)
+  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — previous source manuscript (Nov 1, 2026)
   - `read-first/index.html` — complete online reader
   - `chapters.md` — current 25-chapter contents page
   - `START-HERE.md` — Project orientation
@@ -181,7 +182,7 @@ FROM THE STORM TO THE FIRE (Memoir)
 
 | **If you need...** | **Look in...** |
 |---|---|
-| Current full manuscript | `from-the-storm-to-the-fire/downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` and `read-first/index.html` |
+| Current full manuscript | `from-the-storm-to-the-fire/downloads/From-the-Storm-to-the-Fire-Master-2026-11-30-draft.txt` and `read-first/index.html` |
 | Current book table of contents | `from-the-storm-to-the-fire/chapters.md` |
 | Online reader | `https://daniel-lingar.github.io/from-the-storm-to-the-fire/read-first/` |
 | WRH curriculum sessions (30+) | `wrh-master-platform/curriculum/` |
