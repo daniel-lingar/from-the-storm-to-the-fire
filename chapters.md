@@ -38,6 +38,7 @@ The live reader is the **Complete 25-Chapter Master**, organized in five parts a
 
 - [Chapter 8 — The Yo-Yo and the Band-Aid]({{ '/read-first/' | relative_url }}#chapter-08-the-yo-yo-and-the-band-aid)
 - [Chapter 9 — Adrift in North Dakota]({{ '/read-first/' | relative_url }}#chapter-09-adrift-in-north-dakota)
+- [Chapter 9.5 — The Front]({{ '/read-first/' | relative_url }}#chapter-09-5-the-front)
 - [Chapter 10 — Burning in Cold Places]({{ '/read-first/' | relative_url }}#chapter-10-burning-in-cold-places)
 
 ## Part IV — Decoding the Fire

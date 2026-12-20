@@ -1,6 +1,6 @@
 # MASTER INDEX — Daniel Lingar's Complete Project Ecosystem
 
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 17, 2026  
 **Purpose:** Single source of truth for trauma-informed projects, curriculum, and business infrastructure  
 **For:** Quick reference when memory/focus is difficult (CPTSD support)
 
@@ -25,8 +25,8 @@ You have **18 core repositories** across five focused clusters:
 - **Description:** The current public memoir is the Complete 25-Chapter Master, five parts
 - **Status:** ✅ CURRENT PUBLIC READER — Complete 25-Chapter Master
 - **Key Files:**
-  - `downloads/From-the-Storm-to-the-Fire-Master-2026-11-30-draft.txt` — current source manuscript (Nov 30, 2026 draft, 36-name loss list)
-  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — previous source manuscript (Nov 1, 2026)
+  - `downloads/From-the-Storm-to-the-Fire-Master-2026-11-30-draft.txt` — current source manuscript (Nov 30, 2026 master, updated Dec 7 and Dec 17, 2026; 38-name loss list)
+  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — Word master, regenerated Dec 17, 2026 from the current manuscript (38-name loss list)
   - `read-first/index.html` — complete online reader
   - `chapters.md` — current 25-chapter contents page
   - `START-HERE.md` — Project orientation
