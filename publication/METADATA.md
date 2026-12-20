@@ -4,7 +4,7 @@
 **From the Storm to the Fire**
 
 ## Subtitle
-**The Truth Behind the Silence**
+**Not Healed, But Aligned**
 
 ## Edition Label
 **Early Reader Edition**
@@ -16,7 +16,7 @@ Daniel “Bret” Lingar
 A raw memoir about Complex PTSD, addiction, grief, shame, fatherhood, collapse, and the long process of turning survival into language.
 
 ## Long Description
-**From the Storm to the Fire: The Truth Behind the Silence** is a memoir about what happens when a nervous system learns survival before safety.
+**From the Storm to the Fire: Not Healed, But Aligned** is a memoir about what happens when a nervous system learns survival before safety.
 
 Daniel “Bret” Lingar writes from lived experience: premature birth, childhood fear, addiction, grief, family rupture, relationship damage, legal collapse, fatherhood, shame, and the search for language after decades of being misunderstood.
 

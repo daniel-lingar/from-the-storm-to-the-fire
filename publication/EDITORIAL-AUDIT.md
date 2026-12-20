@@ -1,6 +1,6 @@
 # Editorial Audit
 
-## From the Storm to the Fire: The Truth Behind the Silence
+## From the Storm to the Fire: Not Healed, But Aligned
 **Author:** Daniel “Bret” Lingar  
 **Audit Purpose:** Identify what must be cleaned before publication without changing the raw manuscript source.
 
@@ -174,7 +174,7 @@ Reason:
 
 Recommended label:
 
-**From the Storm to the Fire: The Truth Behind the Silence — Early Reader Edition**
+**From the Storm to the Fire: Not Healed, But Aligned — Early Reader Edition**
 
 ---
 

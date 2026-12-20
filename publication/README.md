@@ -1,6 +1,6 @@
 # Publication Control Folder
 
-This folder is the publication-preparation control center for **From the Storm to the Fire: The Truth Behind the Silence** by Daniel “Bret” Lingar.
+This folder is the publication-preparation control center for **From the Storm to the Fire: Not Healed, But Aligned** by Daniel “Bret” Lingar.
 
 The manuscript source currently remains in the top-level `README.md`. Do **not** delete or overwrite that file until the manuscript has been safely split into chapter files and verified.
 

@@ -1,7 +1,7 @@
 # Export Instructions
 
 ## Goal
-Prepare **From the Storm to the Fire: The Truth Behind the Silence — Early Reader Edition** for clean PDF ebook export.
+Prepare **From the Storm to the Fire: Not Healed, But Aligned — Early Reader Edition** for clean PDF ebook export.
 
 The raw manuscript currently lives in the top-level `README.md`. Do not export that file directly until it has been split, cleaned, and proofed.
 

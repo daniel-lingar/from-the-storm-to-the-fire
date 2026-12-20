@@ -6,7 +6,7 @@ Some lives do not break all at once.
 
 They burn slowly.
 
-**From the Storm to the Fire: The Truth Behind the Silence** is Daniel “Bret” Lingar’s raw account of growing up inside fear, carrying unspoken trauma into adulthood, falling into addiction, losing family, failing people he loved, and finally finding the language to understand the machinery underneath the wreckage.
+**From the Storm to the Fire: Not Healed, But Aligned** is Daniel “Bret” Lingar’s raw account of growing up inside fear, carrying unspoken trauma into adulthood, falling into addiction, losing family, failing people he loved, and finally finding the language to understand the machinery underneath the wreckage.
 
 This is not a clean recovery story.
 
@@ -42,7 +42,7 @@ A raw memoir about Complex PTSD, addiction, shame, fatherhood, grief, and the ma
 
 ## Long Storefront Description
 
-**From the Storm to the Fire: The Truth Behind the Silence** is a raw memoir about Complex PTSD, addiction, shame, grief, fatherhood, and the long road from survival to accountability.
+**From the Storm to the Fire: Not Healed, But Aligned** is a raw memoir about Complex PTSD, addiction, shame, grief, fatherhood, and the long road from survival to accountability.
 
 Daniel “Bret” Lingar writes from inside the wreckage: premature birth, childhood fear, family violence, addiction, relationship damage, legal collapse, loss, isolation, and the painful work of learning that survival patterns can become destructive when they are never understood.
 
@@ -70,7 +70,7 @@ A memoir about Complex PTSD, addiction, shame, and the fire that nearly consumed
 
 I wrote this book because silence kept the machinery hidden.
 
-**From the Storm to the Fire: The Truth Behind the Silence** is not a triumph story and not an excuse. It is a raw memoir about Complex PTSD, addiction, grief, shame, fatherhood, collapse, and what happens when survival patterns finally get named.
+**From the Storm to the Fire: Not Healed, But Aligned** is not a triumph story and not an excuse. It is a raw memoir about Complex PTSD, addiction, grief, shame, fatherhood, collapse, and what happens when survival patterns finally get named.
 
 The storm shaped me.
 The fire nearly consumed me.

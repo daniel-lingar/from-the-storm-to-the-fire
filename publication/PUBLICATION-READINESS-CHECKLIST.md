@@ -1,6 +1,6 @@
 # Publication Readiness Checklist
 
-## From the Storm to the Fire: The Truth Behind the Silence
+## From the Storm to the Fire: Not Healed, But Aligned
 **Author:** Daniel “Bret” Lingar  
 **Status:** Manuscript present; publication cleanup required before final export.
 
