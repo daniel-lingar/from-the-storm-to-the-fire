@@ -1,6 +1,6 @@
 # From the Storm to the Fire
 
-## The Truth Behind the Silence
+## Not Healed, But Aligned
 
 **Daniel “Bret” Lingar**
 
