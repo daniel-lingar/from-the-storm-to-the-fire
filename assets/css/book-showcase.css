@@ -308,3 +308,8 @@ body { background: #000; color: var(--ink); }
 .wordmark-footer .wordmark-copy { color: #f5f3ef; }
 .site-footer p em { color: var(--ember); }
 .back-top { color: #eeeaf1; }
+
+/* Final cover (approved Dec 20, 2026) */
+.book-cover-img { display:block; width:clamp(230px,25vw,315px); aspect-ratio:2/3; object-fit:cover; border:1px solid rgba(255,255,255,.16); }
+@media (max-width:900px){ .book-cover-img{ width:clamp(190px,27vw,250px);} }
+@media (max-width:640px){ .book-cover-img{ width:min(59vw,235px);} }

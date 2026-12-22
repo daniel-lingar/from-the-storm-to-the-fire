@@ -7,7 +7,7 @@ description: Complete table of contents for the live 25-chapter master of From t
 
 # Contents
 
-The live reader is the **Complete 25-Chapter Master**, organized in five parts and followed by the final thought.
+The live reader is the **Complete 25-Chapter Master**, organized in five parts, with Chapter 9.5 as an interlude, followed by the Final Thought, The Arrow, and an appendix of 60 reflections.
 
 [Read the complete book online]({{ '/read-first/' | relative_url }})
 [Download the Word master (.docx)]({{ '/downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx' | relative_url }})
@@ -44,7 +44,7 @@ The live reader is the **Complete 25-Chapter Master**, organized in five parts a
 ## Part IV — Decoding the Fire
 
 - [Chapter 11 — Decoding the Fire: Shifting the Blame]({{ '/read-first/' | relative_url }}#chapter-11-decoding-the-fire-shifting-the-blame)
-- [Chapter 12 — The Wrong Diagnoses]({{ '/read-first/' | relative_url }}#chapter-12-the-wrong-diagnoses)
+- [Chapter 12 — Barely in the Room]({{ '/read-first/' | relative_url }}#chapter-12-barely-in-the-room)
 - [Chapter 13 — The Glass Box Blueprint: Wired for Distance and Danger]({{ '/read-first/' | relative_url }}#chapter-13-the-glass-box-blueprint-wired-for-distance-and-danger)
 - [Chapter 14 — Echoes and Amplifiers: When the Blueprint Meets the Storm]({{ '/read-first/' | relative_url }}#chapter-14-echoes-and-amplifiers-when-the-blueprint-meets-the-storm)
 - [Chapter 15 — The Anatomy of Trauma: 60 Reflections from the Inside]({{ '/read-first/' | relative_url }}#chapter-15-the-anatomy-of-trauma-60-reflections-from-the-inside)
@@ -65,5 +65,7 @@ The live reader is the **Complete 25-Chapter Master**, organized in five parts a
 ## Final Thought
 
 - [The Ember That Stayed]({{ '/read-first/' | relative_url }}#final-thought)
+- [The Arrow]({{ '/read-first/' | relative_url }}#the-arrow)
+- [Appendix — 60 Reflections from the Inside]({{ '/read-first/' | relative_url }}#appendix-60-reflections)
 
 [Back to the book page]({{ '/' | relative_url }})

@@ -4,7 +4,7 @@
 
 **Daniel “Bret” Lingar**
 
-The current public reader is based on the **Complete 25-Chapter Master**, organized in five parts and followed by *The Ember That Stayed*.
+The current public reader is based on the **Complete 25-Chapter Master**, organized in five parts, with Chapter 9.5 as an interlude, followed by *The Ember That Stayed*, *The Arrow*, and an appendix of 60 reflections.
 
 ## Read the current edition
 

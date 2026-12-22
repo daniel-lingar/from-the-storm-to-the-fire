@@ -4,7 +4,7 @@
 
 ## Current public edition
 
-The live reader and site navigation use the **Complete 25-Chapter Master**: 25 chapters in five parts, followed by the final thought.
+The live reader and site navigation use the **Complete 25-Chapter Master**: 25 chapters in five parts, with Chapter 9.5 as an interlude, followed by the Final Thought, The Arrow, and an appendix of 60 reflections.
 
 - [Read the complete book online](https://daniel-lingar.github.io/from-the-storm-to-the-fire/read-first/)
 - [Browse the contents](https://daniel-lingar.github.io/from-the-storm-to-the-fire/chapters/)
