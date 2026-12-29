@@ -26,7 +26,7 @@ You have **18 core repositories** across five focused clusters:
 - **Status:** ✅ CURRENT PUBLIC READER — Complete 25-Chapter Master
 - **Key Files:**
   - `downloads/From-the-Storm-to-the-Fire-Master-2026-11-30-draft.txt` — current source manuscript (Nov 30, 2026 master, updated Dec 7, Dec 17, and Dec 28, 2026; 39-name loss list)
-  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — Word master, regenerated Dec 17, 2026 from the current manuscript (38-name loss list; Dec 28, 2026 Justice Louden addition pending Word regeneration)
+  - `downloads/From-the-Storm-to-the-Fire-Complete-25-Chapter-Master.docx` — Word master, regenerated Dec 17, 2026 from the current manuscript (38-name loss list; Dec 28, 2026 Justice Adam Loudon addition pending Word regeneration)
   - `read-first/index.html` — complete online reader
   - `chapters.md` — current 25-chapter contents page
   - `START-HERE.md` — Project orientation
